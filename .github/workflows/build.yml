@@ -47,7 +47,7 @@ jobs:
           test "$(git -C stockfish rev-parse HEAD)" = "$STOCKFISH_COMMIT"
 
       - name: Cache Ren'Py download
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/renpy-dl
           key: renpy-${{ env.RENPY_VERSION }}-sdk
