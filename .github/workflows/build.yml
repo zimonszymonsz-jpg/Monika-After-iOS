@@ -182,7 +182,7 @@ jobs:
           grep -qx OK $s/io/verify_a.txt
 
       - name: Package the Monika Sync submod
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: MonikaSync-submod
           path: submod
